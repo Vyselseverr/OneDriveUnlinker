@@ -1,0 +1,13 @@
+# Compiled binaries (publish via GitHub Releases)
+*.exe
+*.pdb
+*.dll
+
+# Local backups, logs & IDE files
+*.reg
+*.log
+*.ini
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
